@@ -1,0 +1,11 @@
+<svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+<!-- CurioVision: a TV screen split into compartments in the app's own type colours (movies blue,
+     series green, live yellow), one grey with a white dot, on a small stand. -->
+<rect x="8" y="8" width="184" height="124" rx="22" fill="none" stroke="#F2F4F7" stroke-width="8"/>
+<rect x="24" y="24" width="56" height="92" rx="8" fill="#4A8CFF"/>
+<rect x="88" y="24" width="88" height="40" rx="8" fill="#3CCF91"/>
+<rect x="88" y="72" width="40" height="44" rx="8" fill="#F5C518"/>
+<rect x="136" y="72" width="40" height="44" rx="8" fill="#2A3038"/>
+<circle cx="156" cy="94" r="7" fill="#F2F4F7"/>
+<rect x="80" y="140" width="40" height="8" rx="4" fill="#F2F4F7"/>
+</svg>

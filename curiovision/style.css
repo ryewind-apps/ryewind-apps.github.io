@@ -1,0 +1,62 @@
+/* CurioVision's web pages: the app's own look (dark, the type colours, Outfit). Self-contained:
+   nothing outside this folder is used. */
+@font-face { font-family: 'Outfit'; src: url('Outfit.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+
+:root {
+    --bg: #1A1F26;
+    --panel: #232A33;
+    --line: #2F3742;
+    --text: #F2F4F7;
+    --dim: #A9B1BC;
+    --movie: #4A8CFF;
+    --series: #3CCF91;
+    --live: #F5C518;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 'Outfit', system-ui, sans-serif;
+}
+a { color: var(--movie); }
+a:hover { color: var(--text); }
+
+.page { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+
+.top { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); margin-bottom: 32px; }
+.top img { width: 56px; height: auto; }
+.wordmark { font-size: 28px; letter-spacing: 0.2px; }
+.wordmark b { font-weight: 700; color: var(--text); }
+.wordmark span { font-weight: 400; color: var(--dim); }
+
+h1 { font-size: 34px; font-weight: 600; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 22px; font-weight: 600; margin: 36px 0 10px; padding-left: 12px; border-left: 4px solid var(--movie); }
+h2.series { border-color: var(--series); }
+h2.live { border-color: var(--live); }
+.lead { font-size: 20px; color: var(--dim); margin: 0 0 24px; }
+.dim { color: var(--dim); }
+ul, ol { padding-left: 22px; }
+li { margin: 6px 0; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 20px 0; }
+.card { background: var(--panel); border-left: 4px solid var(--movie); border-radius: 8px; padding: 14px 16px; }
+.card.series { border-color: var(--series); }
+.card.live { border-color: var(--live); }
+.card b { display: block; margin-bottom: 4px; }
+.card p { margin: 0; color: var(--dim); font-size: 15px; }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 500; }
+
+.button { display: inline-block; background: var(--live); color: #1A1F26; font-weight: 600; text-decoration: none;
+    padding: 10px 18px; border-radius: 8px; }
+.button:hover { color: #1A1F26; filter: brightness(1.08); }
+
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+footer a { color: var(--dim); }
