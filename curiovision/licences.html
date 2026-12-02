@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CurioVision licences</title>
+<meta name="description" content="The open-source software, font and services CurioVision uses, their licences, and where to get their source code.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Keep in step with js/licences.js (what the app shows in Settings) and with what each build ships. -->
+<div class="page">
+
+<a class="top" href="./"><img src="logo.svg" alt=""><span class="wordmark"><b>Curio</b><span>Vision</span></span></a>
+
+<h1>Licences</h1>
+<p class="lead">CurioVision is built with these open-source projects, font and services. Thank you to everyone who makes them.</p>
+
+<h2>FFmpeg <span class="dim">(Windows app)</span></h2>
+<p>The Windows app plays films a browser can't by passing them through <a href="https://ffmpeg.org/">FFmpeg</a>.
+FFmpeg is licensed under the <a href="https://www.gnu.org/licenses/lgpl-3.0.html">GNU Lesser General Public Licence, version 3</a>;
+a copy of the licence is in the app's folder (resources\ffmpeg\LICENSE.txt). CurioVision runs FFmpeg's own unchanged programs
+(ffmpeg.exe and ffprobe.exe) and doesn't change FFmpeg itself.</p>
+<ul>
+    <li><strong>The build used:</strong> FFmpeg 9.1, "n9.1-7-gb19b76de55", the LGPL build for Windows (win64-lgpl) made by the
+        <a href="https://github.com/FFmpeg-Builds/FFmpeg-Builds">FFmpeg-Builds project</a>.</li>
+    <li><strong>Its source code:</strong> FFmpeg's source for that version is at
+        <a href="https://github.com/FFmpeg/FFmpeg/commit/b19b76de55">FFmpeg's repository (commit b19b76de55)</a>,
+        also at <a href="https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/b19b76de55">git.ffmpeg.org</a> and via <a href="https://ffmpeg.org/download.html">ffmpeg.org</a>. The scripts that built it, with the source of the libraries
+        inside it, are at <a href="https://github.com/FFmpeg-Builds/FFmpeg-Builds">github.com/FFmpeg-Builds/FFmpeg-Builds</a>.</li>
+    <li>If any of these links stop working, email <a href="mailto:ryewind.apps@gmail.com">ryewind.apps@gmail.com</a> and you'll be
+        sent a copy of the source.</li>
+</ul>
+
+<h2 class="series">Electron <span class="dim">(Windows app)</span></h2>
+<p>The Windows app runs in <a href="https://www.electronjs.org/">Electron</a>, MIT licence, which includes Chromium and
+other open-source parts. Their licences are in the app's folder: LICENSE and LICENSES.chromium.html.</p>
+
+<h2 class="series">AndroidX Media3 <span class="dim">(Android app)</span></h2>
+<p>The Android app plays video with <a href="https://developer.android.com/media/media3">AndroidX Media3</a> (ExoPlayer),
+<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache Licence 2.0</a>.</p>
+
+<h2 class="live">The Outfit font <span class="dim">(all versions)</span></h2>
+<p><a href="https://github.com/Outfitio/Outfit-Fonts">Outfit</a> by the Outfit Project Authors, under the
+<a href="https://openfontlicense.org/">SIL Open Font Licence 1.1</a>. A copy is in the app (fonts/OFL.txt).</p>
+
+<h2 class="live">The Movie Database (TMDB) <span class="dim">(all versions)</span></h2>
+<p>Details, posters and cast come from <a href="https://www.themoviedb.org/">TMDB</a>, with your own key.
+This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+
+<h2>The demo playlist's films</h2>
+<p>Big Buck Bunny (2008) and Sintel (2010), Blender Foundation, CC BY 3.0. Elephants Dream (2006), Blender Foundation and
+Netherlands Media Art Institute, CC BY 2.5. They are hosted by the Internet Archive and Wikimedia Commons, not by Ryewind.</p>
+
+<footer>
+    <nav>
+        <a href="./">About</a>
+        <a href="terms.html">Terms of use</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="licences.html">Licences</a>
+        <a href="mailto:ryewind.apps@gmail.com">Contact</a>
+        <a href="../">All Ryewind apps</a>
+    </nav>
+    CurioVision is made by Ryewind.
+</footer>
+
+</div>
+</body>
+</html>
