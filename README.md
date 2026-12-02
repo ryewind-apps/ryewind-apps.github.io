@@ -18,7 +18,8 @@ The developer website for Ryewind's apps, served by GitHub Pages at
    GitHub, so pull first, never take it from a handover, and compare before committing.
 3. **Never rename or remove these addresses:** `/` (the Ryewind home page), `/page100/`,
    `/page100/privacy.html`, `/page100/contact.html` and `/page100/test.html` (testers' joining
-   page). The app stores and testers link to them.
+   page), `/curiovision/licences.html` and `/curiovision/demo.m3u`. The apps, app stores and
+   testers link to them.
 4. **Run a link check before each commit.** Serve the folder locally and check that every page,
    and every stylesheet, script, font and image it uses, loads (status 200). For example:
 
