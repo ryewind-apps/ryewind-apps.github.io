@@ -1,0 +1,16 @@
+#EXTM3U
+# CurioVision demo playlist: free, openly licensed films, for trying the app (and for app store
+# reviewers). Paste this file's address into CurioVision as a playlist link:
+#   https://ryewind-apps.github.io/curiovision/demo.m3u
+#
+# The films are hosted by the Internet Archive and Wikimedia Commons, not by Ryewind.
+#   Big Buck Bunny (2008): (c) copyright 2008, Blender Foundation, www.bigbuckbunny.org. Licence: CC BY 3.0.
+#   Sintel (2010): (c) copyright Blender Foundation, durian.blender.org. Licence: CC BY 3.0.
+#   Elephants Dream (2006): (c) copyright 2006, Blender Foundation / Netherlands Media Art Institute,
+#     www.elephantsdream.org. Licence: CC BY 2.5.
+#EXTINF:-1 tvg-name="Big Buck Bunny (2008)" group-title="Open films",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 tvg-name="Sintel (2010)" group-title="Open films",Sintel (2010)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.720p.vp9.webm
+#EXTINF:-1 tvg-name="Elephants Dream (2006)" group-title="Open films",Elephants Dream (2006)
+https://archive.org/download/ElephantsDream/ed_hd_512kb.mp4
